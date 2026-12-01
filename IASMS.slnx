@@ -1,0 +1,7 @@
+<Solution>
+  <Configurations>
+    <Platform Name="x64" />
+    <Platform Name="x86" />
+  </Configurations>
+  <Project Path="IASMS/IASMS.vcxproj" Id="d6dcd9e5-59c6-4b9a-95df-52fc137ff1a2" />
+</Solution>
