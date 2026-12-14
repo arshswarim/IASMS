@@ -65,7 +65,7 @@ int main()
         case 6:
             saveProducts();
             saveSalesHistory();
-            cout << "Exiting library management system..." << endl;
+            cout << "Grocery store and Billing System..." << endl;
             break;
         default:
             cout << "Invalid choice. Please try again." << endl;
